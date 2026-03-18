@@ -1,0 +1,35 @@
+{
+    "name": "awarely",
+    "short_name": "awarely",
+    "start_url": ".",
+    "display": "standalone",
+    "background_color": "#0175C2",
+    "theme_color": "#0175C2",
+    "description": "Awarely — A personalised knowledge feed that makes you smarter every day. Awarely combines breaking news with AI-powered context cards — showing you not just what happened, but why it matters and how we got here. Pick topics you care about — finance, psychology, cricket, tech — and get a feed that connects current events to deeper knowledge. Every swipe teaches you something real.",
+    "orientation": "portrait-primary",
+    "prefer_related_applications": false,
+    "icons": [
+        {
+            "src": "icons/Icon-192.png",
+            "sizes": "192x192",
+            "type": "image/png"
+        },
+        {
+            "src": "icons/Icon-512.png",
+            "sizes": "512x512",
+            "type": "image/png"
+        },
+        {
+            "src": "icons/Icon-maskable-192.png",
+            "sizes": "192x192",
+            "type": "image/png",
+            "purpose": "maskable"
+        },
+        {
+            "src": "icons/Icon-maskable-512.png",
+            "sizes": "512x512",
+            "type": "image/png",
+            "purpose": "maskable"
+        }
+    ]
+}

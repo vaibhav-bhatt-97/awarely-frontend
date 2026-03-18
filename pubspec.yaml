@@ -1,0 +1,60 @@
+name: awarely
+description: "Awarely — A personalised knowledge feed that makes you smarter every day. Awarely combines breaking news with AI-powered context cards — showing you not just what happened, but why it matters and how we got here. Pick topics you care about — finance, psychology, cricket, tech — and get a feed that connects current events to deeper knowledge. Every swipe teaches you something real."
+
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.9.2
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+#  appsflyer_sdk: ^6.13.1
+  dio:
+  # Supabase
+  supabase_flutter: ^2.3.4
+
+  # State Management
+  bloc: ^9.0.0
+  flutter_bloc: ^9.1.1
+  equatable: ^2.0.5
+
+  # Dependency Injection
+  get_it: ^7.6.4
+  injectable: ^2.3.2
+
+  # Storage
+  flutter_secure_storage: ^9.0.0
+  shared_preferences: ^2.2.2
+
+  # Utilities
+  dartz: ^0.10.1
+
+  # Routing
+  go_router: ^13.0.0
+
+  cached_network_image: ^3.3.1
+  share_plus: ^7.2.2
+  url_launcher: ^6.2.4
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  flutter_lints: ^5.0.0
+  flutter_launcher_icons: ^0.14.4
+  build_runner: ^2.4.7
+  injectable_generator: ^2.4.1
+
+flutter_icons:
+  android: true
+  ios: true
+  image_path: "assets/images/tara_launcher.png"
+  remove_alpha_ios: true
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/images/
